@@ -23,9 +23,9 @@ The types of Events are:
 
 ---
 
-### Thing 
+### Thing
 
-#### Methods
+**Methods**
 
 `string Thing:getName()`
 >Returns the name of the Thing.
