@@ -1,7 +1,5 @@
 ## Tutorials
 
-## Tutorials
-
 * [Creating New Things](#creating-new-things)
 * [Creating New Rooms](#creating-new-rooms)
 * [Creating New Quests](#creating-new-quests)
