@@ -1,7 +1,5 @@
 ## Documentation
 
-## Documentation
-
 ### Globals 
 
 `table Gauzarbeit.Event`
