@@ -32,6 +32,8 @@ function EvilChair:onInspect(inspector)
 end
 ```
 
+***
+
 ### Creating New Rooms
 
 A room is basically a square on the map grid. Inside it can be Players and Things. A room can either be an important landmark where important NPCs reside or just a regular part of the map like a forest area. 
@@ -62,6 +64,8 @@ function Thing:onTalk(talker)
 
 end
 ```
+
+***
 
 ### Creating New Quests
 
